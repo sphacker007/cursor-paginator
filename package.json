@@ -1,0 +1,44 @@
+{
+  "name": "cursor-paginator",
+  "version": "0.1.0",
+  "description": "A bank transactions API with signed keyset cursors that never skip or repeat a row under concurrent writes, plus a change-sequence sync feed, model-checked against the offset baseline.",
+  "type": "module",
+  "license": "MIT",
+  "author": "cursor-paginator contributors",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "dist/app.js",
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "generate": "tsx scripts/generate.ts",
+    "demo": "tsx scripts/demo.ts",
+    "explain": "tsx scripts/explain.ts",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.0.0",
+    "express": "^5.1.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@types/better-sqlite3": "^7.6.0",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "@types/supertest": "^6.0.0",
+    "eslint": "^9.0.0",
+    "fast-check": "^4.0.0",
+    "prettier": "^3.0.0",
+    "supertest": "^7.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.6.0",
+    "typescript-eslint": "^8.0.0",
+    "vitest": "^3.0.0"
+  }
+}
